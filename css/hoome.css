@@ -1,0 +1,109 @@
+.hero {
+  min-height: 570px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.hero .hero-content .subtitle {
+  color: #d98279;
+  letter-spacing: 4px;
+  font-weight: bold;
+  font-size: 13px;
+}
+.hero .hero-content h1 {
+  font-family: "DejaVu", serif;
+  color: #743d48;
+  font-size: 58px;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+.hero .hero-content p {
+  color: #4b3530;
+  margin-bottom: 25px;
+  font-size: 17px;
+}
+.hero .hero-image img {
+  width: 100%;
+  height: 450px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 45% 45% 20px 20px;
+  box-shadow: 0 15px 35px rgba(75, 53, 48, 0.15);
+  transition: 0.4s;
+}
+.hero .hero-image img:hover {
+  transform: scale(1.03);
+}
+
+.favorites {
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+.favorites h2 {
+  text-align: center;
+  font-family: "DejaVu", serif;
+  color: #743d48;
+  font-size: 38px;
+  margin-bottom: 35px;
+}
+.favorites .flavor-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.favorites .flavor-card {
+  background-color: #ffffff;
+  padding: 17px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(75, 53, 48, 0.08);
+  transition: 0.3s;
+}
+.favorites .flavor-card:hover {
+  transform: translateY(-8px);
+}
+.favorites .flavor-card img {
+  width: 100%;
+  height: 210px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 13px;
+}
+.favorites .flavor-card h3 {
+  color: #743d48;
+  font-family: "DejaVu", serif;
+  font-size: 22px;
+  margin: 15px 0 5px;
+}
+.favorites .flavor-card p {
+  color: #4b3530;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 30px;
+  }
+  .hero .hero-content h1 {
+    font-size: 42px;
+  }
+  .hero .hero-image img {
+    height: 320px;
+  }
+  .favorites .flavor-list {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 769px) and (max-width: 1000px) {
+  .hero {
+    gap: 25px;
+  }
+  .hero .hero-content h1 {
+    font-size: 44px;
+  }
+}/*# sourceMappingURL=hoome.css.map */

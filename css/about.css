@@ -1,0 +1,92 @@
+@charset "UTF-8";
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  padding: 60px 0;
+}
+.about .about-image {
+  width: 100%;
+  height: 420px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(73, 53, 47, 0.12);
+}
+.about .about-content h2 {
+  color: #8c3f55;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+.about .about-content p {
+  color: #49352f;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.values-list {
+  list-style: none;
+  margin-top: 25px;
+}
+.values-list li {
+  color: #49352f;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background-color: #f7d6d0;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+.values-list li:hover {
+  background-color: #e9a49c;
+}
+.values-list li::before {
+  content: "✦";
+  color: #8c3f55;
+  margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+  .about {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 35px 0;
+  }
+  .about .about-image {
+    height: 300px;
+  }
+  .about .about-content h2 {
+    font-size: 26px;
+  }
+}
+.location {
+  padding: 60px 0;
+  text-align: center;
+}
+.location h2 {
+  font-family: "DejaVu Serif", serif;
+  color: #8c3f55;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+.location p {
+  margin-bottom: 25px;
+}
+.location .map {
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(73, 53, 47, 0.12);
+}
+.location .map iframe {
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .location {
+    padding: 35px 0;
+  }
+  .location .map iframe {
+    height: 280px;
+  }
+}/*# sourceMappingURL=about.css.map */

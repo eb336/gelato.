@@ -1,0 +1,142 @@
+$berry: #743d48;
+$rose: #d98279;
+$white: #ffffff;
+$cream: #fff8ef;
+$brown: #4b3530;
+
+.hero {
+    min-height: 570px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+    .hero-content {
+        .subtitle {
+            color: $rose;
+            letter-spacing: 4px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        h1 {
+            font-family: "DejaVu", serif;
+            color: $berry;
+            font-size: 58px;
+            line-height: 1.2;
+            margin: 20px 0;
+        }
+
+        p {
+            color: $brown;
+            margin-bottom: 25px;
+            font-size: 17px;
+        }
+    }
+
+    .hero-image {
+        img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 45% 45% 20px 20px;
+            box-shadow: 0 15px 35px rgba(75, 53, 48, 0.15);
+            transition: 0.4s;
+
+            &:hover {
+                transform: scale(1.03);
+            }
+        }
+    }
+}
+
+
+.favorites {
+    padding-top: 70px;
+    padding-bottom: 70px;
+
+    h2 {
+        text-align: center;
+        font-family: "DejaVu", serif;
+        color: $berry;
+        font-size: 38px;
+        margin-bottom: 35px;
+    }
+
+    .flavor-list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .flavor-card {
+        background-color: $white;
+        padding: 17px;
+        border-radius: 18px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(75, 53, 48, 0.08);
+        transition: 0.3s;
+
+        &:hover {
+            transform: translateY(-8px);
+        }
+
+        img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 13px;
+        }
+
+        h3 {
+            color: $berry;
+            font-family: "DejaVu", serif;
+            font-size: 22px;
+            margin: 15px 0 5px;
+        }
+
+        p {
+            color: $brown;
+            font-size: 14px;
+        }
+    }
+}
+
+// RESPONSIVE
+
+@media (max-width: 768px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+
+        .hero-content {
+            h1 {
+                font-size: 42px;
+            }
+        }
+
+        .hero-image img {
+            height: 320px;
+        }
+    }
+
+    .favorites {
+        .flavor-list {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1000px) {
+    .hero {
+        gap: 25px;
+
+        .hero-content h1 {
+            font-size: 44px;
+        }
+    }
+}
